@@ -36,7 +36,7 @@ local Result = HttpWrapper.JSONDecode(Response.Body)
 print(Result)
 ```
 > [!NOTE]
-> `HttpResponse` -> `StatusCode`, `StatusMessage` may vary from API to API and may not always follow a singular standard <br/>
+> `HttpResponse` -> `StatusCode`, `StatusMessage` may vary from API to API and not always follow a singular standard <br/>
 > With HttpWrapper `ExecutionErrors` will always return a `StatusCode 500`
 
 References:
