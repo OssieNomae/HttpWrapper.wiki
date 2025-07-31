@@ -49,20 +49,6 @@ References:
 - [HttpStatus Codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 
 ***
-### `.PromiseHttpRequest(RequestOptions)`
-Returns a `Promise` of a `HttpResponse`, refer to `HttpRequest`
-```lua
-local Promise = HttpWrapper.PromiseHttpRequest({
-	Url = "https://httpbin.org/get",
-	Method = "GET"
-})
-local Success, Result = Promise:await() -- yields
-```
-References:
-- [Promise](https://github.com/evaera/roblox-lua-promise)
-- [RequestOptions](https://create.roblox.com/docs/reference/engine/classes/HttpService#RequestAsync) -> _Request Dictionary Fields + HTTP Headers_
-
-***
 ### `.AddURLParams(Url, Parameters)`
 Returns the `Url` with `Parameters` added onto
 ```lua
